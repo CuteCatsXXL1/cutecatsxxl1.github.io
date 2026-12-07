@@ -219,6 +219,7 @@ h6 {
     outline-width: 5px;
     outline-style: solid;
     margin-right: 50px;
+    text-align: center;
 }
 
 .other_button:hover {
@@ -250,6 +251,7 @@ h6 {
     outline-width: 5px;
     outline-style: solid;
     margin-right: 50px;
+    text-align: center;
 }
 
 .other_button2:hover {
@@ -319,6 +321,184 @@ h6 {
     margin-bottom: 25px;
 }
 
+.bottom_button {
+    background-color: #003968;
+    max-width: 270px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    max-height: 200px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    outline-color: rgb(165, 215, 255);
+    outline-width: 5px;
+    outline-style: solid;
+    /* margin-right: 50px; */
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.bottom_button:hover {
+    /* max-width: 300px; */
+    max-height: 250px;
+    cursor: url("cursor/hand-pointer.svg"), default;
+    outline-color: white;
+    background-color: #00137e;
+}
+
+.bottom_button2 {
+    background-color: #005304;
+    max-width: 288px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    max-height: 200px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    outline-color: rgb(165, 255, 187);
+    outline-width: 5px;
+    outline-style: solid;
+    margin-right: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.bottom_button2:hover {
+    /* max-width: 300px; */
+    max-height: 290px;
+    cursor: url("cursor/hand-pointer.svg"), default;
+    outline-color: white;
+    background-color: #007e11;
+}
+
+.text {
+    background-color: #000835;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    /* max-height: 200px; */
+    margin-top: 20px;
+    margin-bottom: 20px;
+    outline-color: rgb(165, 215, 255);
+    outline-width: 5px;
+    outline-style: solid;
+}
+
+.body3 {
+    background: #000000;
+    background: linear-gradient(90deg, rgb(80, 0, 0) 0%, rgb(255, 0, 0) 50%, rgb(80, 0, 0) 100%);
+    /* background-image: linear-gradient(rgb(0 0 255 / 0.5), rgb(255 255 0 / 0.5)) */
+    /* background-image: url(images/Someone\ Sitting\ in\ a\ Window\ Digital\ Art.png); */
+    cursor: url("cursor/arrowhead-rounded-outline.svg"), default;
+}
+
+.main_tab3 {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    background-color: #360000;
+    max-width: 1000px;
+    margin-top: 100px;
+    border-radius: 25px;
+    padding: 15px;
+}
+
+.username3 {
+    background-color: #160000;
+    border-radius: 25px;
+}
+
+.pfp3 {
+    border-radius: 100px;
+    outline-style: double;
+    outline-color: rgb(255, 165, 165);
+    outline-width: 10px;
+    -webkit-box-shadow:0px 0px 59px 15px rgb(255, 165, 165);
+    -moz-box-shadow: 0px 0px 59px 15px rgb(255, 165, 165);
+    box-shadow: 0px 0px 59px 15px rgb(255, 165, 165);
+    margin-top: 50px;
+    margin-bottom: 25px;
+}
+
+.important_social_title3 {
+    border-radius: 25px;
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 15px;
+    background-color: #680000
+}
+
+.text3 {
+    background-color: #350000;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    /* max-height: 200px; */
+    margin-top: 20px;
+    margin-bottom: 20px;
+    outline-color: rgb(255, 165, 165);
+    outline-width: 5px;
+    outline-style: solid;
+}
+
+.other_button3 {
+    background-color: #530000;
+    max-width: 288px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    max-height: 200px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    outline-color: rgb(255, 165, 165);
+    outline-width: 5px;
+    outline-style: solid;
+    margin-right: 50px;
+    text-align: center;
+}
+
+.bottom_button3 {
+    background-color: #530000;
+    max-width: 270px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    max-height: 200px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    outline-color: rgb(255, 165, 165);
+    outline-width: 5px;
+    outline-style: solid;
+    /* margin-right: 50px; */
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.bottom_button3:hover {
+    /* max-width: 300px; */
+    max-height: 250px;
+    cursor: url("cursor/hand-pointer.svg"), default;
+    outline-color: white;
+    background-color: #7e0000;
+}
+
+.other_button3:hover {
+    /* max-width: 300px; */
+    max-height: 290px;
+    cursor: url("cursor/hand-pointer.svg"), default;
+    outline-color: white;
+    background-color: #7e0000;
+}
+
 @media (max-width: 1250px) {
   /* … */
   .other_button {
@@ -332,4 +512,9 @@ h6 {
     margin-right: auto;
     margin-top: 15px;
     }
+  /* .bottom_button {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 15px;
+  } */
 }
